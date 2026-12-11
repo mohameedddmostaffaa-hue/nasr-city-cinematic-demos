@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TWO ELVN · تو إلفين أوتو ديتيلينج — مصر الجديدة</title>
+  <meta name="description" content="Two Elvn Auto Detailing في ألماظة، مصر الجديدة — نانو سيراميك، حماية جرافين، إصلاح الخدوش، تلميع البوية والفوانيس وتفاصيل السيارات.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="#top" dir="ltr">
+      <span class="dot"></span>
+      <span data-i18n="brand">TWO ELVN</span>
+      <span class="brand-sub">AUTO DETAILING</span>
+    </a>
+    <nav class="links" aria-label="أقسام الصفحة">
+      <a href="#services" data-i18n="navServices">الخدمات</a>
+      <a href="#work" data-i18n="navWork">شغل المركز</a>
+      <a href="#facts" data-i18n="navFacts">أرقام المركز</a>
+      <a href="#contact" data-i18n="navContact">المكان والحجز</a>
+    </nav>
+    <button class="lang-btn" id="langToggle" type="button">EN</button>
+    <a class="pill" href="#contact" data-i18n="navCta">احجز ميعاد</a>
+  </header>
+
+  <main id="top">
+    <section class="scene hero" data-pose="hero" data-colors="#08090d #2b1018 #e2363c">
+      <div class="panel">
+        <p class="rating-pill" data-i18n-html="ratingBadge"><b>4.8 ★</b> · 167 تقييم على جوجل · ألماظة</p>
+        <p class="eyebrow" data-i18n="s1Eyebrow">ألماظة · مصر الجديدة، القاهرة</p>
+        <h1 class="display" data-i18n-html="s1Title">عناية وتفاصيل<br><em>تبان في اللمعة.</em></h1>
+        <p class="lead" data-i18n="s1Lead">مركز Two Elvn Auto Detailing في ألماظة، مصر الجديدة — نانو سيراميك، حماية جرافين، إصلاح خدوش، تلميع فوانيس وبوية، وغسيل وتفاصيل شاملة يومياً حتى 1 صباحاً.</p>
+        <div class="actions">
+          <a class="btn" href="#contact" data-i18n="s1BtnPrimary">احجز ميعادك</a>
+          <a class="ghost" href="#services" data-i18n="s1BtnGhost">استعرض الخدمات</a>
+        </div>
+      </div>
+      <p class="scroll-hint" data-i18n="scrollHint">اسحب للأسفل</p>
+    </section>
+
+    <section class="scene" id="services" data-pose="focus" data-focus="0" data-colors="#0b0914 #2c1633 #e84855">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s2Eyebrow">خدمات المركز · <b>01</b> / 03</p>
+        <h2 class="display" data-i18n-html="s2Title">نانو سيراميك وحماية جرافين</h2>
+        <p class="lead" data-i18n="s2Lead">تجهيز السطح بدقة ثم تطبيق طبقات حماية النانو سيراميك أو الجرافين لعمق لون ولمعان يدوم.</p>
+        <ul class="ticks">
+          <li data-i18n="s2T1">حماية جرافين للهيكل</li>
+          <li data-i18n="s2T2">نانو سيراميك</li>
+          <li data-i18n="s2T3">حماية واكس ولمعان</li>
+          <li data-i18n="s2T4">تجهيز داخلي بإضاءة فحص</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s2M1K">المواعيد</dt><dd data-i18n="s2M1V">يومياً · 11 ص – 1 ص</dd></div>
+          <div><dt data-i18n="s2M2K">المكان</dt><dd data-i18n="s2M2V">ألماظة، مصر الجديدة</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" data-pose="focus" data-focus="2" data-colors="#0b0d14 #1f2238 #f05a62">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s3Eyebrow">خدمات المركز · <b>02</b> / 03</p>
+        <h2 class="display" data-i18n-html="s3Title">تلميع البوية وإصلاح الخدوش</h2>
+        <p class="lead" data-i18n="s3Lead">معالجة خدوش الإكصدامات والهيكل، تلميع متدرج لإعادة بريق الدهان، وتجديد الفوانيس.</p>
+        <ul class="ticks">
+          <li data-i18n-html="s3T1">استعادة البوية والتلميع</li>
+          <li data-i18n-html="s3T2">إصلاح الخدوش والإكصدامات</li>
+          <li data-i18n="s3T3">تلميع وتجديد الفوانيس</li>
+          <li data-i18n="s3T4">توضيح السعر والخطوات مسبقاً</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s3M1K">الفريق</dt><dd data-i18n="s3M1V">أ. يوسف ونور</dd></div>
+          <div><dt data-i18n="s3M2K">المتابعة</dt><dd data-i18n="s3M2V">متابعة كل خطوة بالترتيب</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" data-pose="focus" data-focus="1" data-colors="#10080c #3a1219 #ff5c66">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s4Eyebrow">خدمات المركز · <b>03</b> / 03</p>
+        <h2 class="display" data-i18n-html="s4Title">ديتيلينج شامل وغسيل</h2>
+        <p class="lead" data-i18n="s4Lead">تنظيف وتفاصيل شاملة للسيارة من الداخل والخارج مع كماليات العناية في مكان واحد.</p>
+        <ul class="ticks">
+          <li data-i18n="s4T1">ديتيلينج داخلي وخارجي</li>
+          <li data-i18n-html="s4T2">تنظيف المقصورة والمقاعد</li>
+          <li data-i18n="s4T3">غسيل فوم دقيق</li>
+          <li data-i18n="s4T4">إكسسوارات السيارات</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s4M1K">الهاتف</dt><dd dir="ltr" data-i18n="s4M1V">010 55348484</dd></div>
+          <div><dt data-i18n="s4M2K">العمل</dt><dd data-i18n="s4M2V">١٤ ساعة يومياً</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" id="work" data-pose="scatter" data-side="left" data-colors="#0b0912 #2d182f #e84855">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n-html="s5Eyebrow">من خرائط جوجل · صور المركز الحقيقية وآراء العملاء</p>
+        <h2 class="display" data-i18n-html="s5Title">من داخل الورشة.<br>وبتجربة أصحاب العربيات.</h2>
+        <div class="gallery">
+          <figure><img src="img/amg-bay.jpg" alt="سيارة مرسيدس داخل مركز Two Elvn"><figcaption data-i18n="fig1">مرسيدس داخل المركز</figcaption></figure>
+          <figure><img src="img/mini-bay.jpg" alt="ميني كوبر بعد التلميع"><figcaption data-i18n="fig2">ميني كوبر بعد التلميع</figcaption></figure>
+          <figure><img src="img/bmw-white.jpg" alt="بي إم دبليو بيضاء داخل Two Elvn"><figcaption data-i18n="fig3">بي إم دبليو داخل المركز</figcaption></figure>
+          <figure><img src="img/passat-gloss.jpg" alt="فولكس فاجن باسات"><figcaption data-i18n="fig4">تلميع وحماية</figcaption></figure>
+          <figure><img src="img/bmw-bay.jpg" alt="فحص اللمعة لسيارة بي إم دبليو"><figcaption data-i18n="fig5">فحص الدهان واللمعة</figcaption></figure>
+          <figure><img src="img/lancer-bay.jpg" alt="ميتسوبيشي لانسر داخل المركز"><figcaption data-i18n="fig6">تجهيز الواجهة والفوانيس</figcaption></figure>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3 dir="ltr">Mohamed H.</h3>
+            <p dir="ltr">"Amazing experience! Honestly, the best car detailing place in Egypt. My front bumper got scratched recently and I was really upset, but they handled everything perfectly. Mr. Youssef reassured me it would come back even better than before and he truly delivered."</p>
+            <p class="quote-meta">Google Maps review</p>
+          </article>
+          <article class="card">
+            <h3 dir="ltr">Remon E.</h3>
+            <p dir="ltr">"Place is very clean, service is highly recommended. Nour was very friendly and helpful and made sure all the steps were followed as planned."</p>
+            <p class="quote-meta">Google Maps review</p>
+          </article>
+        </div>
+        <p class="note" data-i18n="s5Note">التقييمات منقولة حرفياً من صفحة Two Elvn - Auto detailing على خرائط جوجل.</p>
+      </div>
+    </section>
+
+    <section class="scene" id="facts" data-pose="count" data-colors="#0a090d #33131b #e2363c">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n="s6Eyebrow">بيانات موثقة · خرائط جوجل</p>
+        <h2 class="display" data-i18n-html="s6Title">تقييم 4.8 من<br>167 عميلاً.</h2>
+        <ol class="steps">
+          <li><b data-count="4.8" data-decimals="1">4.8</b><span data-i18n="st1T">تقييم جوجل</span><small data-i18n="st1D">متوسط تقييم أصحاب السيارات على خرائط جوجل.</small></li>
+          <li><b data-count="167" data-decimals="0">167</b><span data-i18n="st2T">تقييم موثق</span><small data-i18n="st2D">تشيد بالنظافة وإصلاح الخدوش والمتابعة.</small></li>
+          <li><b data-count="14" data-decimals="0">14</b><span data-i18n="st3T">ساعة يومياً</span><small data-i18n="st3D">مفتوح من 11 صباحاً حتى 1 بعد منتصف الليل.</small></li>
+          <li><b data-count="7" data-decimals="0">7</b><span data-i18n="st4T">أيام أسبوعياً</span><small data-i18n="st4D">استقبال طوال أيام الأسبوع.</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="scene" id="contact" data-pose="orbit" data-colors="#09090e #2c1018 #e2363c">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n="s7Eyebrow">الموقع والتواصل</p>
+        <h2 class="display" data-i18n-html="s7Title">شرّفنا بالعربية<br>في ألماظة.</h2>
+        <div class="contact-grid">
+          <div class="info-box">
+            <div class="info-row"><strong data-i18n="lblAddr">العنوان</strong><span data-i18n="valAddr">باركينج ألماظة، مصر الجديدة، القاهرة 4461145</span></div>
+            <div class="info-row"><strong data-i18n="lblHours">مواعيد العمل</strong><span data-i18n="valHours">يومياً: 11:00 صباحاً – 1:00 صباحاً</span></div>
+            <div class="info-row"><strong data-i18n="lblPhone">الهاتف / واتساب</strong><span dir="ltr"><a href="tel:01055348484">010 55348484</a></span></div>
+            <iframe class="map-frame" title="موقع Two Elvn Auto detailing" loading="lazy" src="https://maps.google.com/maps?q=30.0894175,31.3484179&z=17&hl=ar&output=embed"></iframe>
+            <a class="ghost" href="https://maps.google.com/?cid=8485246575825528745" target="_blank" rel="noopener" data-i18n="mapLink">فتح على خرائط جوجل</a>
+          </div>
+          <form class="form" data-demo>
+            <div class="chips" role="group">
+              <label><input type="checkbox" name="need" value="ceramic"><span data-i18n="chip1">نانو / جرافين</span></label>
+              <label><input type="checkbox" name="need" value="polish"><span data-i18n-html="chip2">تلميع وإصلاح خدوش</span></label>
+              <label><input type="checkbox" name="need" value="detailing"><span data-i18n="chip3">ديتيلينج شامل</span></label>
+            </div>
+            <input name="name" placeholder="الاسم" data-i18n-ph="phName" autocomplete="name">
+            <input name="contact" placeholder="نوع العربية ورقم الهاتف (عرض تجريبي)" data-i18n-ph="phContact">
+            <button class="btn" type="submit" data-i18n="formBtn">حجز تجريبي</button>
+            <p class="form-note" hidden data-i18n="formNote">هذا عرض تجريبي: لم يتم إرسال أي بيانات. للتواصل الحقيقي: 010 55348484</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene finale" data-pose="finale" data-colors="#06070b #240c13 #e2363c">
+      <p class="giant" aria-hidden="true" dir="ltr" data-i18n="giantWord">TWO ELVN</p>
+      <p class="giant-sub" aria-hidden="true" dir="ltr">AUTO DETAILING · ALMAZAH · HELIOPOLIS</p>
+      <footer class="foot">
+        <span data-i18n="footerCopy">© Two Elvn - Auto detailing · ألماظة، مصر الجديدة (نسخة عرض تجريبية)</span>
+        <a href="#top" data-i18n="backTop">العودة للأعلى ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="rail" aria-hidden="true"><i></i></div>
+  <script type="module" src="page.js"></script>
+  <script type="module" src="stage.js"></script>
+</body>
+</html>

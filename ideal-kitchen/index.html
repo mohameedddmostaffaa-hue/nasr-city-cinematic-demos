@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>أيديال كيتشن · Ideal kitchen — مصطفى النحاس، مدينة نصر</title>
+  <meta name="description" content="Ideal kitchen في مشروع 17 عمارة 20 مصطفى النحاس، مدينة نصر — تصميم وتصنيع المطابخ والدريسنج بدقة مواعيد وضمان حقيقي.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <span class="dot"></span>
+      <span data-i18n="brand">أيديال كيتشن</span>
+      <span class="brand-sub" dir="ltr">IDEAL KITCHEN</span>
+    </a>
+    <nav class="links" aria-label="أقسام الصفحة">
+      <a href="#showroom" data-i18n="navShowroom">المطابخ</a>
+      <a href="#projects" data-i18n="navWork">الأعمال والتقييمات</a>
+      <a href="#facts" data-i18n="navFacts">أرقامنا</a>
+      <a href="#contact" data-i18n="navContact">المعرض والحجز</a>
+    </nav>
+    <button class="lang-btn" id="langToggle" type="button">EN</button>
+    <a class="pill" href="#contact" data-i18n="navCta">معاينة</a>
+  </header>
+
+  <main id="top">
+    <section class="scene hero" data-pose="hero" data-colors="#0c0907 #462816 #d9a76a">
+      <div class="panel">
+        <p class="rating-pill" data-i18n-html="ratingBadge"><b>4.8 ★</b> · 249 تقييم على جوجل · مصطفى النحاس</p>
+        <p class="eyebrow" data-i18n="s1Eyebrow">مصطفى النحاس · مدينة نصر</p>
+        <h1 class="display" data-i18n-html="s1Title">مطابخ بتفاصيل<br><em>ودقة تصنيع.</em></h1>
+        <p class="lead" data-i18n="s1Lead">شركة Ideal kitchen في شارع مصطفى النحاس، مدينة نصر — تصميم وتصنيع المطابخ والدريسنج بأعلى خامات مع التزام كامل بمواعيد التسليم والصيانة.</p>
+        <div class="actions">
+          <a class="btn" href="#contact" data-i18n="s1BtnPrimary">زيارة المعرض</a>
+          <a class="ghost" href="#showroom" data-i18n="s1BtnGhost">شاهد التنفيذ</a>
+        </div>
+      </div>
+      <p class="scroll-hint" data-i18n="scrollHint">اسحب للأسفل</p>
+    </section>
+
+    <section class="scene" id="showroom" data-pose="focus" data-focus="0" data-colors="#120c08 #543118 #e8ba7a">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s2Eyebrow">من المعرض · <b>01</b> / 03</p>
+        <h2 class="display" data-i18n="s2Title">مطابخ وجزر متصلة</h2>
+        <p class="lead" data-i18n="s2Lead">تصميم مخصص لمساحة مطبخك يجمع بين الخشب المضلع والرخام الداكن والإضاءة المخفية.</p>
+        <ul class="ticks">
+          <li data-i18n="s2T1">توزيع جزر وبار مخصص</li>
+          <li data-i18n-html="s2T2">أخشاب ودهانات مطفية فاخرة</li>
+          <li data-i18n="s2T3">رفع مقاسات هندسي دقيق</li>
+          <li data-i18n="s2T4">تشطيب نهائي متقن</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s2M1K">المواعيد</dt><dd data-i18n="s2M1V">السبت – الخميس 12 – 11 م</dd></div>
+          <div><dt data-i18n="s2M2K">المكان</dt><dd data-i18n="s2M2V">مصطفى النحاس، مدينة نصر</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" data-pose="focus" data-focus="1" data-colors="#0b0d0f #2c241b #d9a76a">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s3Eyebrow">من المعرض · <b>02</b> / 03</p>
+        <h2 class="display" data-i18n-html="s3Title">خزائن زجاج ودريسنج</h2>
+        <p class="lead" data-i18n="s3Lead">وحدات بيلت إن، دواليب تخزين زجاجية مضيئة، وغرف دريسنج مفصلة حسب الطلب.</p>
+        <ul class="ticks">
+          <li data-i18n="s3T1">خزائن عرض زجاجية مضيئة</li>
+          <li data-i18n-html="s3T2">وحدات بيلت إن للأجهزة</li>
+          <li data-i18n="s3T3">ميكانيزمات عالية الجودة</li>
+          <li data-i18n-html="s3T4">دريسنج روم وتجهيزات داخلية</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s3M1K">الجودة</dt><dd data-i18n="s3M1V">99+ إشادة بجودة الخامات</dd></div>
+          <div><dt data-i18n="s3M2K">الإشراف</dt><dd data-i18n="s3M2V">أ. إبراهيم وفريق المهندسين</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" data-pose="focus" data-focus="2" data-colors="#0e0a07 #3c2212 #e4b576">
+      <div class="panel">
+        <p class="eyebrow" data-i18n-html="s4Eyebrow">من المعرض · <b>03</b> / 03</p>
+        <h2 class="display" data-i18n-html="s4Title">دقة مواعيد وضمان حقيقي</h2>
+        <p class="lead" data-i18n="s4Lead">فريق مهندسين وفنيين ملتزم بمواعيد التسليم والتركيب مع التزام فعلي بالضمان والصيانة.</p>
+        <ul class="ticks">
+          <li data-i18n="s4T1">التزام صارم بموعد التسليم</li>
+          <li data-i18n="s4T2">احترام الضمان وخدمة ما بعد البيع</li>
+          <li data-i18n="s4T3">متابعة من المهندسين والفنيين</li>
+          <li data-i18n="s4T4">صيانة ودعم سريع</li>
+        </ul>
+        <dl class="meta">
+          <div><dt data-i18n="s4M1K">الهاتف</dt><dd dir="ltr" data-i18n="s4M1V">010 07502758</dd></div>
+          <div><dt data-i18n="s4M2K">العنوان</dt><dd data-i18n="s4M2V">مشروع 17، عمارة 20</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene" id="projects" data-pose="scatter" data-side="left" data-colors="#0c0908 #382315 #d9a76a">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n-html="s5Eyebrow">من خرائط جوجل · مشاريع حقيقية وآراء العملاء</p>
+        <h2 class="display" data-i18n-html="s5Title">تنفيذ على الواقع.<br>وشهادة العملاء.</h2>
+        <div class="gallery">
+          <figure><img src="img/marble-island.jpg" alt="مطبخ بخشب مضلع وجزيرة رخام من Ideal kitchen"><figcaption data-i18n-html="fig1">جزيرة خشب مضلع ورخام داكن</figcaption></figure>
+          <figure><img src="img/wood-glass.jpg" alt="مطبخ خشب وزجاج مضيء"><figcaption data-i18n-html="fig2">خزائن زجاج مضيئة وخشب</figcaption></figure>
+          <figure><img src="img/showroom-night.jpg" alt="واجهة معرض Ideal kitchen في مدينة نصر"><figcaption data-i18n="fig3">معرض مصطفى النحاس ليلاً</figcaption></figure>
+          <figure><img src="img/beige-galley.jpg" alt="مطبخ لاكيه بيج لامع"><figcaption data-i18n="fig4">مطبخ بيج لامع</figcaption></figure>
+          <figure><img src="img/brass-pantry.jpg" alt="مطبخ بتفاصيل نحاسية وإضاءة دافئة"><figcaption data-i18n-html="fig5">وحدة عرض بإطار نحاسي</figcaption></figure>
+          <figure><img src="img/warm-lshape.jpg" alt="مطبخ حرف L خشب وبيج"><figcaption data-i18n="fig6">تصميم L عملي</figcaption></figure>
+        </div>
+        <div class="cards three">
+          <article class="card">
+            <h3 dir="ltr">Ahmad W.</h3>
+            <p dir="ltr">"From start to finish, their team showed an impressive level of professionalism, commitment, and attention to detail. The quality of their work is outstanding — everything was executed with precision, from the materials they used to the final finishing touches."</p>
+            <p class="quote-meta">Google Maps review</p>
+          </article>
+          <article class="card">
+            <h3 dir="ltr">Ahmed N.</h3>
+            <p dir="ltr">"Thank you so much for the kitchen and the beautiful design. The company is very respectful in terms of delivery and maintenance deadlines. And I thank Mr. Ibrahim; he is truly the epitome of good taste and respect."</p>
+            <p class="quote-meta">Google Maps review</p>
+          </article>
+          <article class="card">
+            <h3>زائر على خرائط جوجل</h3>
+            <p>"تعامل راقى ودقة فى المواعيد ودقة فى التصنيع انصح بالتعامل وشكرا جزيلا على المجهود الجميل وعلى المهندسين وجميع الفنيين فعلا شكرًا جزيلا"</p>
+            <p class="quote-meta">Google Maps review</p>
+          </article>
+        </div>
+        <p class="note" data-i18n="s5Note">نصوص التقييمات منقولة حرفياً من صفحة Ideal kitchen على خرائط جوجل.</p>
+      </div>
+    </section>
+
+    <section class="scene" id="facts" data-pose="count" data-colors="#0a0806 #331e10 #d9a76a">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n="s6Eyebrow">بيانات موثقة · خرائط جوجل</p>
+        <h2 class="display" data-i18n-html="s6Title">تقييم 4.8 من<br>249 عميلاً.</h2>
+        <ol class="steps">
+          <li><b data-count="4.8" data-decimals="1">4.8</b><span data-i18n="st1T">تقييم جوجل</span><small data-i18n="st1D">متوسط التقييم على خرائط جوجل.</small></li>
+          <li><b data-count="249" data-decimals="0">249</b><span data-i18n="st2T">تقييم موثق</span><small data-i18n="st2D">تشيد بالخامات والمواعيد والضمان.</small></li>
+          <li><b data-count="99" data-decimals="0">99</b><span data-i18n="st3T">إشادة بالجودة</span><small data-i18n="st3D">ذكر صريح لجودة المطبخ في 99 مراجعة.</small></li>
+          <li><b data-count="7" data-decimals="0">7</b><span data-i18n="st4T">أيام أسبوعياً</span><small data-i18n="st4D">السبت–الخميس 12–11 م · الجمعة 2–11 م.</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="scene" id="contact" data-pose="orbit" data-colors="#0c0907 #3c2214 #d9a76a">
+      <div class="panel wide">
+        <p class="eyebrow" data-i18n="s7Eyebrow">المعرض والتواصل</p>
+        <h2 class="display" data-i18n-html="s7Title">تفضل بزيارة المعرض<br>في مصطفى النحاس.</h2>
+        <div class="contact-grid">
+          <div class="info-box">
+            <div class="info-row"><strong data-i18n="lblAddr">العنوان</strong><span data-i18n="valAddr">مشروع ١٧، عمارة ٢٠ شارع مصطفى النحاس، مدينة نصر، القاهرة</span></div>
+            <div class="info-row"><strong data-i18n="lblHours">مواعيد العمل</strong><span data-i18n="valHours">السبت – الخميس: 12:00 ظ – 11:00 م · الجمعة: 2:00 ظ – 11:00 م</span></div>
+            <div class="info-row"><strong data-i18n="lblPhone">الهاتف / واتساب</strong><span dir="ltr"><a href="tel:01007502758">010 07502758</a></span></div>
+            <iframe class="map-frame" title="موقع Ideal kitchen" loading="lazy" src="https://maps.google.com/maps?q=30.0572246,31.3679651&z=17&hl=ar&output=embed"></iframe>
+            <a class="ghost" href="https://maps.google.com/?cid=2633198951056902044" target="_blank" rel="noopener" data-i18n="mapLink">فتح على خرائط جوجل</a>
+          </div>
+          <form class="form" data-demo>
+            <div class="chips" role="group">
+              <label><input type="checkbox" name="need" value="kitchen"><span data-i18n="chip1">مطبخ مخصص</span></label>
+              <label><input type="checkbox" name="need" value="dressing"><span data-i18n-html="chip2">دريسنج وتخزين</span></label>
+              <label><input type="checkbox" name="need" value="visit"><span data-i18n="chip3">حجز معاينة</span></label>
+            </div>
+            <input name="name" placeholder="الاسم" data-i18n-ph="phName" autocomplete="name">
+            <input name="contact" placeholder="رقم الهاتف أو مساحة المطبخ (عرض تجريبي)" data-i18n-ph="phContact">
+            <button class="btn" type="submit" data-i18n="formBtn">إرسال تجريبي</button>
+            <p class="form-note" hidden data-i18n="formNote">هذا عرض تجريبي: لم يتم إرسال أي بيانات. للتواصل الحقيقي: 010 07502758</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene finale" data-pose="finale" data-colors="#070504 #2a180d #d9a76a">
+      <p class="giant" aria-hidden="true" dir="ltr" data-i18n="giantWord">IDEAL KITCHEN</p>
+      <p class="giant-sub" aria-hidden="true" dir="ltr">INTERIORS &amp; CUSTOM KITCHENS · NASR CITY</p>
+      <footer class="foot">
+        <span data-i18n="footerCopy">© Ideal kitchen · مصطفى النحاس، مدينة نصر (نسخة عرض تجريبية)</span>
+        <a href="#top" data-i18n="backTop">العودة للأعلى ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="rail" aria-hidden="true"><i></i></div>
+  <script type="module" src="page.js"></script>
+  <script type="module" src="stage.js"></script>
+</body>
+</html>
